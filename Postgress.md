@@ -1,4 +1,4 @@
-Types in Postgres:
+### Types in Postgres:
 
 JavaScript type,PostgreSQL type
 string,text / varchar
